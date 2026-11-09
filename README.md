@@ -248,3 +248,4 @@ Made with ❤️ for accessibility and inclusion
 *Built to help dyslexic readers everywhere — because everyone deserves to read without limits.*
 
 </div>
+   
